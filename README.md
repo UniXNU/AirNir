@@ -1,7 +1,7 @@
 # AirNir
 
-AIR to NIR to IR3 compiler kit. Reads original metallib or AIR, lowers to NIR, emits A740 IR3 and exports interfaces and constant state.
+AIR shader translation support.
 
-Current state: offline compiler for original UI shaders. It is not the runtime path.
+Offline compilation supports original UI shaders. The runtime uses metal2vulkan and Turnip.
 
-Built by `scripts/build-air-nir-host.py` in UniXNU.
+Build and interface details: [documentation](https://unixnu.com/drivers/air-nir). Component sources and dependencies: [catalog](https://unixnu.com/reference/components).
